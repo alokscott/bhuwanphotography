@@ -1,0 +1,27 @@
+{
+  "brand": "BHUWAN GUPTA",
+  "tagline": "YOU FEEL. I FOCUS. WE FRAME",
+  "intro": "A wedding is a validation coupled with the showcase of love — inclusive of every fleeting gesture, every family, every feeling.",
+  "subintro": "We create fiction out of reality.",
+  "hero": [
+    {"src":"https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=2200&q=85","alt":"Wedding couple in a quiet moment"},
+    {"src":"https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=2200&q=85","alt":"Bride and groom celebrating"},
+    {"src":"https://images.unsplash.com/photo-1606800052052-a08af7148866?auto=format&fit=crop&w=2200&q=85","alt":"Bridal portrait"}
+  ],
+  "stories": [
+    {"title":"AARAV X ISHA", "place":"JAIPUR", "src":"https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=2200&q=85"},
+    {"title":"KABIR X MEERA", "place":"GOA", "src":"https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=1400&q=80"},
+    {"title":"RHEA X ARJUN", "place":"DELHI", "src":"https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1400&q=80"}
+  ],
+  "testimonials": [
+    {"quote":"Every frame felt honest, warm and completely us.","name":"Riya & Arjun","place":"NEW DELHI"},
+    {"quote":"Bhuwan saw the moments we missed and turned them into memories.","name":"Meera & Kabir","place":"GOA"},
+    {"quote":"The photographs feel like a film we can step back into.","name":"Isha & Aarav","place":"JAIPUR"}
+  ],
+  "about_title": "WE CREATE FICTION OUT OF REALITY.",
+  "about": "Bhuwan Gupta is a visual diary for modern Indian weddings — intimate, cinematic and honest.",
+  "enquire_title": "LET'S MAKE SOMETHING LAST.",
+  "enquire_text": "Tell us a little about your day, your people and the feeling you want to remember.",
+  "contact": "hello@bhuwangupta.com",
+  "instagram": "@bhuwangupta"
+}
